@@ -1,0 +1,97 @@
+{
+  "as_of_utc": "2026-12-11T22:37:25+00:00",
+  "headline": {
+    "value": 6.7747,
+    "weighting_method": "TDP-weighted",
+    "unit": "USD per GPU-hour",
+    "n_chips_included": 7,
+    "chips": [
+      {
+        "chip": "B200",
+        "price_per_hr_usd": 8.5933,
+        "tdp_w": 1000,
+        "weight": 0.2247
+      },
+      {
+        "chip": "B300",
+        "price_per_hr_usd": 14.35,
+        "tdp_w": 1000,
+        "weight": 0.2247
+      },
+      {
+        "chip": "H100",
+        "price_per_hr_usd": 3.6083,
+        "tdp_w": 700,
+        "weight": 0.1573
+      },
+      {
+        "chip": "H200",
+        "price_per_hr_usd": 4.9,
+        "tdp_w": 700,
+        "weight": 0.1573
+      },
+      {
+        "chip": "A100",
+        "price_per_hr_usd": 1.6264,
+        "tdp_w": 400,
+        "weight": 0.0899
+      },
+      {
+        "chip": "L40S",
+        "price_per_hr_usd": 1.0267,
+        "tdp_w": 350,
+        "weight": 0.0787
+      },
+      {
+        "chip": "RTX A6000",
+        "price_per_hr_usd": 0.795,
+        "tdp_w": 300,
+        "weight": 0.0674
+      }
+    ]
+  },
+  "unweighted": {
+    "value": 4.9857,
+    "weighting_method": "Unweighted mean",
+    "unit": "USD per GPU-hour",
+    "n_chips_included": 7
+  },
+  "methodology": "GPUMedian Composite Index = \u03a3_i (TDP_i / \u03a3 TDP) \u00d7 settle_i, where settle_i is the chip's latest GPUMedian quality-adjusted daily settle (provider=computeindex, tier=ci_live_settle). TDP is the canonical nameplate power envelope of each chip, used as a proxy for compute production weight. Weights renormalize across chips with an available settle. Published daily at 06:20 UTC.",
+  "history_90d": [
+    {
+      "ts_utc": "2026-12-11T00:09:03+00:00",
+      "value": 2.8894,
+      "n_chips": 9
+    },
+    {
+      "ts_utc": "2026-12-11T01:50:44+00:00",
+      "value": 5.975,
+      "n_chips": 10
+    },
+    {
+      "ts_utc": "2026-12-11T01:51:15+00:00",
+      "value": 7.6699,
+      "n_chips": 7
+    },
+    {
+      "ts_utc": "2026-12-11T01:54:50+00:00",
+      "value": 7.614,
+      "n_chips": 7
+    },
+    {
+      "ts_utc": "2026-12-11T01:55:48+00:00",
+      "value": 7.614,
+      "n_chips": 7
+    },
+    {
+      "ts_utc": "2026-12-11T12:36:59+00:00",
+      "value": 7.6376,
+      "n_chips": 7
+    },
+    {
+      "ts_utc": "2026-12-11T22:37:25+00:00",
+      "value": 6.7747,
+      "n_chips": 7
+    }
+  ]
+}
