@@ -1,14 +1,14 @@
 {
-  "as_of_utc": "2026-12-11T22:37:25+00:00",
+  "as_of_utc": "2026-12-12T06:20:01+00:00",
   "headline": {
-    "value": 6.7747,
+    "value": 6.6825,
     "weighting_method": "TDP-weighted",
     "unit": "USD per GPU-hour",
     "n_chips_included": 7,
     "chips": [
       {
         "chip": "B200",
-        "price_per_hr_usd": 8.5933,
+        "price_per_hr_usd": 8.2925,
         "tdp_w": 1000,
         "weight": 0.2247
       },
@@ -20,7 +20,7 @@
       },
       {
         "chip": "H100",
-        "price_per_hr_usd": 3.6083,
+        "price_per_hr_usd": 3.4517,
         "tdp_w": 700,
         "weight": 0.1573
       },
@@ -51,7 +51,7 @@
     ]
   },
   "unweighted": {
-    "value": 4.9857,
+    "value": 4.9203,
     "weighting_method": "Unweighted mean",
     "unit": "USD per GPU-hour",
     "n_chips_included": 7
@@ -91,6 +91,11 @@
     {
       "ts_utc": "2026-12-11T22:37:25+00:00",
       "value": 6.7747,
+      "n_chips": 7
+    },
+    {
+      "ts_utc": "2026-12-12T06:20:01+00:00",
+      "value": 6.6825,
       "n_chips": 7
     }
   ]
