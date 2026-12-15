@@ -1,0 +1,5 @@
+ts_utc,composite_index_value,weighting_method,n_chips_included
+2026-12-15T20:20:25+00:00,5.611013,unweighted_mean_v2,6
+2026-12-15T20:20:25+00:00,6.96514231325301,tdp_weighted_v2,6
+2026-12-15T06:20:01+00:00,4.92031385281385,unweighted_mean_v1,7
+2026-12-15T06:20:01+00:00,6.68248212461696,tdp_weighted_v1,7
