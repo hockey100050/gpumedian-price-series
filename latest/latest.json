@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-16T06:20:01+00:00",
+  "as_of_utc": "2026-12-17T06:20:01+00:00",
   "headline": {
-    "value": 7.0078,
+    "value": 6.4286,
     "weighting_method": "TDP-weighted",
     "unit": "USD per GPU-hour",
     "n_chips_included": 6,
@@ -9,55 +9,55 @@
       {
         "chip": "B200",
         "form_factor": "SXM",
-        "price_per_hr_usd": 9.0899,
+        "price_per_hr_usd": 8.6621,
         "tdp_w": 1000,
         "weight": 0.241,
-        "n_listings": 40
+        "n_listings": 72
       },
       {
         "chip": "B300",
         "form_factor": "SXM",
-        "price_per_hr_usd": 12.5479,
+        "price_per_hr_usd": 10.8265,
         "tdp_w": 1000,
         "weight": 0.241,
-        "n_listings": 18
+        "n_listings": 58
       },
       {
         "chip": "H100",
         "form_factor": "SXM",
-        "price_per_hr_usd": 4.0361,
+        "price_per_hr_usd": 3.8542,
         "tdp_w": 700,
         "weight": 0.1687,
-        "n_listings": 49
+        "n_listings": 77
       },
       {
         "chip": "H200",
         "form_factor": "SXM",
-        "price_per_hr_usd": 5.0969,
+        "price_per_hr_usd": 4.9058,
         "tdp_w": 700,
         "weight": 0.1687,
-        "n_listings": 70
+        "n_listings": 76
       },
       {
         "chip": "A100",
         "form_factor": "SXM",
-        "price_per_hr_usd": 1.4814,
+        "price_per_hr_usd": 1.5277,
         "tdp_w": 400,
         "weight": 0.0964,
-        "n_listings": 58
+        "n_listings": 50
       },
       {
         "chip": "L40S",
         "form_factor": "PCIe",
-        "price_per_hr_usd": 1.3115,
+        "price_per_hr_usd": 1.2775,
         "tdp_w": 350,
         "weight": 0.0843,
-        "n_listings": 29
+        "n_listings": 30
       }
     ]
   },
   "unweighted": {
-    "value": 5.594,
+    "value": 5.1756,
     "weighting_method": "Unweighted mean",
     "unit": "USD per GPU-hour",
     "n_chips_included": 6
@@ -72,6 +72,11 @@
     {
       "ts_utc": "2026-12-16T06:20:01+00:00",
       "value": 7.0078,
+      "n_chips": 6
+    },
+    {
+      "ts_utc": "2026-12-17T06:20:01+00:00",
+      "value": 6.4286,
       "n_chips": 6
     }
   ]
